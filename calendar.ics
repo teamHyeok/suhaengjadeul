@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:수행자들
+BEGIN:VEVENT
+UID:wol-school-close-20270108@practice.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:접수 마감: 월정사 출가학교
+DESCRIPTION:http://www.woljeongsa.org/bbs/content.php?co_id=203020\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seongdo-day-20270115@practice.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:성도재일 철야정진
+DESCRIPTION:https://www.beopbo.com/news/articleView.html?idxno=339586\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gimcheon-close-20270331@practice.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:접수 마감: 김천불교대학
+DESCRIPTION:http://www.jikjisa.or.kr/bbs/board.php?bo_table=6010&wr_id=79
+ 7\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bexpo-seoul-day-20270408@practice.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:서울국제불교박람회
+DESCRIPTION:https://www.bexpo.kr/\n날짜는 바뀔 수 있어요. 공식
+  안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:wol-short-close-20270423@practice.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:접수 마감: 월정사 낭만출가학교
+DESCRIPTION:http://www.woljeongsa.org/bbs/content.php?co_id=203020\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yeondeunghoe-day-20270508@practice.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:연등회
+DESCRIPTION:https://www.llf.or.kr:443/info/schedule.php\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:buddha-birthday-day-20270513@practice.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:부처님오신날 봉축법요식
+DESCRIPTION:https://www.llf.or.kr:443/info/schedule.php\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bexpo-daegu-day-20270617@practice.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:대한민국불교문화엑스포
+DESCRIPTION:https://bexpodg.kr/\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bexpo-busan-day-20270805@practice.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270809
+SUMMARY:부산국제불교박람회
+DESCRIPTION:http://www.busanbexpo.kr/\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
