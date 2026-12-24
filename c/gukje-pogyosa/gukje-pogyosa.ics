@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:국제포교사고시
+BEGIN:VEVENT
+UID:gukje-pogyosa-close-20270115@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:접수 마감: 국제포교사고시
+DESCRIPTION:https://www.buddhism.or.kr/board/view.php?tn=news_01_02&board
+ _contents_idx=214754\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
