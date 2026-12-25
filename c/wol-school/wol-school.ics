@@ -12,5 +12,10 @@ SUMMARY:접수 마감: 월정사 출가학교
 DESCRIPTION:http://www.woljeongsa.org/bbs/content.php?co_id=203020\n날
  짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 월정사 출가학교
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

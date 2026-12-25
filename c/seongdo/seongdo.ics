@@ -12,5 +12,10 @@ SUMMARY:성도재일 철야정진
 DESCRIPTION:https://www.beopbo.com/news/articleView.html?idxno=339586\n
  날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:성도재일 철야정진
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
