@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:불교신문 신춘문예
+BEGIN:VEVENT
+UID:ibulgyo-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:불교신문 신춘문예 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.10.30에 접수를 시작했어요.\nhtt
+ ps://www.ibulgyo.com/news/articleView.html?idxno=443178\n정리한 쪽: 
+ https://suhaengjadeul.com/c/ibulgyo/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:불교신문 신춘문예 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

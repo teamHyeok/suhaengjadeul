@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:조계사 불교대학
+BEGIN:VEVENT
+UID:jogyesa-college-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:조계사 불교대학 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.1.5에 접수를 시작했어요.\nhttps
+ ://www.jogyesa.kr/board/notice/board_view.php?search_category=6&num=7997
+ \n정리한 쪽: https://suhaengjadeul.com/c/jogyesa-college/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:조계사 불교대학 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

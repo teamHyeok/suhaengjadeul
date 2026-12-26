@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:접수 마감: 월정사 낭만출가학교
 DESCRIPTION:http://www.woljeongsa.org/bbs/content.php?co_id=203020\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://suhaengjadeul.com/c/wol-short/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 월정사 낭만출가학교
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 월정사 낭만출가학교

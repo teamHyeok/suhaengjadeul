@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:국제선명상대회
+BEGIN:VEVENT
+UID:seon-festival-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:국제선명상대회 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2025.4.1에 열렸어요.\nhttps://seonmedita
+ tionsummit.kr/\n정리한 쪽: https://suhaengjadeul.com/c/seon-festival
+ /
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:국제선명상대회 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

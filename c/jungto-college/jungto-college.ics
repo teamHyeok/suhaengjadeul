@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:정토불교대학
+BEGIN:VEVENT
+UID:jungto-college-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:정토불교대학 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.16에 접수를 마감했어요.\nhttp
+ s://www.jungto.org/edu/junior\n정리한 쪽: https://suhaengjadeul.com/
+ c/jungto-college/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:정토불교대학 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

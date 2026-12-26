@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270412
 SUMMARY:서울국제불교박람회
 DESCRIPTION:https://www.bexpo.kr/\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.
+  안내를 확인하세요.\n정리한 쪽: https://suhaengjadeul.com/c/
+ bexpo-seoul/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울국제불교박람회
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:서울국제불교박람회

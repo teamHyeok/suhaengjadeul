@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전승 전통등 경연대회
+BEGIN:VEVENT
+UID:lantern-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:전승 전통등 경연대회 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.10.26에 접수를 시작했어요.\nhtt
+ ps://www.llf.or.kr:443/bbs/board.php?bo_table=notice&wr_id=4186\n정리
+ 한 쪽: https://suhaengjadeul.com/c/lantern/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전승 전통등 경연대회 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

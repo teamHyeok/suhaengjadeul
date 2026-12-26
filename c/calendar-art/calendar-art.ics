@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:불교 달력 사진·미술 공모
+BEGIN:VEVENT
+UID:calendar-art-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:불교 달력 공모 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.2.21에 접수를 시작했어요.\nhttp
+ s://www.beopbo.com/news/articleView.html?idxno=333962\n정리한 쪽: ht
+ tps://suhaengjadeul.com/c/calendar-art/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:불교 달력 공모 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:신행수기·발원문 공모
+BEGIN:VEVENT
+UID:sinhaeng-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:신행수기·발원문 공모 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.1에 접수를 시작했어요.\nhttps
+ ://www.beopbo.com/news/articleView.html?idxno=337098\n정리한 쪽: htt
+ ps://suhaengjadeul.com/c/sinhaeng/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신행수기·발원문 공모 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

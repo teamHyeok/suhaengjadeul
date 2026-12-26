@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:수덕사 보살행학교
+BEGIN:VEVENT
+UID:sudeoksa-school-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:수덕사 보살행학교 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.20에 접수를 마감했어요.\nhttp
+ ://monk.buddhism.or.kr/bbs/board.php?bo_table=1010&wr_id=57\n정리한 
+ 쪽: https://suhaengjadeul.com/c/sudeoksa-school/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:수덕사 보살행학교 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

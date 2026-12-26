@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:대한민국불교미술대전
+BEGIN:VEVENT
+UID:bulmijeon-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:대한민국불교미술대전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2023.8.23에 접수를 시작했어요.\nhttp
+ s://www.buddhism.or.kr/m/board/view.php?scale=10&tn=news_01_02&board_con
+ tents_idx=212118\n정리한 쪽: https://suhaengjadeul.com/c/bulmijeon/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:대한민국불교미술대전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

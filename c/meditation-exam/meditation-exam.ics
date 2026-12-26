@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:불교명상지도사 고시
+BEGIN:VEVENT
+UID:meditation-exam-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:불교명상지도사 고시 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.2.1에 접수를 시작했어요.\nhttps
+ ://www.beopbo.com/news/articleView.html?idxno=330659\n정리한 쪽: htt
+ ps://suhaengjadeul.com/c/meditation-exam/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:불교명상지도사 고시 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

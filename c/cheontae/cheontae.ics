@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:천태예술공모대전
+BEGIN:VEVENT
+UID:cheontae-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:천태예술공모대전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.16에 접수를 시작했어요.\nhttp
+ s://www.beopbo.com/news/articleView.html?idxno=334816\n정리한 쪽: ht
+ tps://suhaengjadeul.com/c/cheontae/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:천태예술공모대전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

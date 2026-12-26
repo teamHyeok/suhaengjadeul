@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:조계사 불교기본교육
+BEGIN:VEVENT
+UID:jogyesa-basic-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:불교기본교육 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.2.2에 접수를 시작했어요.\nhttps
+ ://www.jogyesa.kr/board/notice/board_view.php?search_category=6&num=8298
+ \n정리한 쪽: https://suhaengjadeul.com/c/jogyesa-basic/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:불교기본교육 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:진관사 국행수륙재
+BEGIN:VEVENT
+UID:jingwansa-look-2027@practice.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:진관사 국행수륙재 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.10.24에 열렸어요.\nhttps://www.jink
+ wansa.org/suryuk/?pCode=647\n정리한 쪽: https://suhaengjadeul.com/c/
+ jingwansa/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:진관사 국행수륙재 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
