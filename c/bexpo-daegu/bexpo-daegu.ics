@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270621
 SUMMARY:대한민국불교문화엑스포
-DESCRIPTION:https://bexpodg.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://suhaengjadeul.com/c/b
- expo-daegu/
+DESCRIPTION:엑스코\nhttps://bexpodg.kr/\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://suhaengja
+ deul.com/c/bexpo-daegu/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

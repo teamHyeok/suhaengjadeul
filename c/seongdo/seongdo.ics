@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:성도재일 철야정진
-DESCRIPTION:https://www.beopbo.com/news/articleView.html?idxno=339586\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://suhaengjadeul.com/c/seongdo/
+DESCRIPTION:전국 사찰\nhttps://www.beopbo.com/news/articleView.html?i
+ dxno=339586\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
+ 세요.\n정리한 쪽: https://suhaengjadeul.com/c/seongdo/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

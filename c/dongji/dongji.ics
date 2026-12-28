@@ -9,9 +9,9 @@ DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271222
 DTEND;VALUE=DATE:20271223
 SUMMARY:동지 기도와 팥죽
-DESCRIPTION:https://www.beopbo.com/news/articleView.html?idxno=339714\n
- 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://suhaengjadeul.com/c/dongji/
+DESCRIPTION:전국 사찰\nhttps://www.beopbo.com/news/articleView.html?i
+ dxno=339714\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
+ 세요.\n정리한 쪽: https://suhaengjadeul.com/c/dongji/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
