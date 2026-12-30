@@ -435,6 +435,9 @@ td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}td:f
 #changes li>a:not(:first-child),#changes .lk{display:inline-flex;align-items:center;min-height:44px;margin-right:14px}
 #changes del{color:var(--ink2)}#changes strong{color:var(--brand)}
 
+#my .gi[data-sif-options]:not([hidden]){display:block;color:var(--ink);font-weight:600}
+#my .sif-line{display:block}
+
 /* whole prayers and pieces to learn from: only on sites with data/prayers */
 .pv .write-now{display:flex;align-items:center;flex-wrap:wrap;gap:0 16px}
 .pv .write-now span{font-size:15px}
